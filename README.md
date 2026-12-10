@@ -68,6 +68,7 @@ timeline
 ## Threat Modeling
 - [Microsoft Threat Modeling](https://www.microsoft.com/securityengineering/sdl/threatmodeling)
 - [OWASP Threat Modeling](https://owasp.org/www-community/Threat_Modeling)
+- [Privacy Threat Models (I ❤ PETs)](https://i-love-pets.github.io/threat-models/)
 
 ## Threat Modeling Tools
 - [Microsoft Threat Modeling Tool](https://learn.microsoft.com/azure/security/develop/threat-modeling-tool) - The Threat Modeling Tool is a core element of the Microsoft Security Development Lifecycle ([SDL](https://www.microsoft.com/securityengineering/sdl)). It allows software architects to identify and mitigate potential security issues early, when they are relatively easy and cost-effective to resolve. As a result, it greatly reduces the total cost of development.
